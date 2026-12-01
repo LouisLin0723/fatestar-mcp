@@ -9,6 +9,7 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 - Endpoint (API key header): https://www.fatestar.top/api/mcp
 - School: San He (三合派). Geng-stem Si Hua: Lu Tai Yang, Quan Wu Qu, Ke Tian Tong, Ji Tai Yin.
 - Transit Si Hua: annual uses the year stem; monthly / daily / hourly use the real calendar month / day / hour stem (same as iztro and 文墨天机; changed 2026-11-23, earlier results for these three levels differed); decade and minor periods use the palace stem.
+- Late Zi hour: a birth from 23:00 to 23:59 counts as the next day's Zi hour (the lunar day and day pillar move to the next day), same as 文墨天机 and most Ziwei software; changed 2026-12-02, earlier results for these births differed. With longitude, the true-solar-time hour decides.
 - Pricing: charts and transits are free; AI readings cost US$0.10 (long questions US$0.20). New accounts get a one-time US$3 trial.
 
 ## Tools
