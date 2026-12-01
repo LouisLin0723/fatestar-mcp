@@ -18,7 +18,7 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 | ziwei_chart | Natal chart: 12 palaces, 14 main stars, brightness, Si Hua, patterns | Free |
 | ziwei_transits | Decade / minor / annual / monthly / daily / hourly periods | Free |
 | ziwei_reading | AI reading of a chart for a question | Paid |
-| fatestar_credits | Remaining credits | Free (sign-in) |
+| fatestar_credits | Remaining coins | Free (sign-in) |
 | fatestar_list_charts / fatestar_get_chart / fatestar_save_chart | Charts saved in your account | Free (sign-in) |
 
 ## Install
