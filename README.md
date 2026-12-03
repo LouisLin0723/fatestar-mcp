@@ -11,6 +11,7 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 - Transit Si Hua: annual uses the year stem; monthly / daily / hourly use the real calendar month / day / hour stem (same as iztro and 文墨天机; changed 2026-11-23, earlier results for these three levels differed); decade and minor periods use the palace stem.
 - Late Zi hour: a birth from 23:00 to 23:59 counts as the next day's Zi hour (the lunar day and day pillar move to the next day), same as 文墨天机 and most Ziwei software; changed 2026-12-02, earlier results for these births differed. With longitude, the true-solar-time hour decides.
 - Pricing: charts and transits are free; AI readings cost US$0.10 (long questions US$0.20). New accounts get a one-time US$3 trial.
+- Limits: charting without sign-in is free up to 100 per IP per day. REST responses carry `RateLimit` / `RateLimit-Policy` headers, and a 429 adds `Retry-After`. Every tool declares an `outputSchema` and returns matching `structuredContent`. The API version is in the path (`/api/v1`); breaking changes go to a new version, and an endpoint being removed sends `Deprecation` / `Sunset` headers at least 90 days ahead ([OpenAPI](https://www.fatestar.top/api/v1/openapi.json)).
 
 ## Tools
 
@@ -20,7 +21,7 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 | ziwei_transits | Decade / minor / annual / monthly / daily / hourly periods | Free |
 | ziwei_reading | AI reading of a chart for a question | Paid |
 | fatestar_credits | Remaining coins | Free (sign-in) |
-| fatestar_list_charts / fatestar_get_chart / fatestar_save_chart | Charts saved in your account | Free (sign-in) |
+| fatestar_list_charts / fatestar_get_chart / fatestar_save_chart | Charts saved in your account (the list pages: pass the returned `nextCursor` as `cursor`) | Free (sign-in) |
 
 ## Install
 
