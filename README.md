@@ -7,7 +7,8 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 
 - Endpoint (OAuth): https://www.fatestar.top/mcp
 - Endpoint (API key header): https://www.fatestar.top/api/mcp
-- School: San He (三合派). Geng-stem Si Hua: Lu Tai Yang, Quan Wu Qu, Ke Tian Tong, Ji Tai Yin.
+- School: San He (三合派) by default. The optional `school` parameter of `ziwei_chart` / `ziwei_transits` selects one of 7 school presets: `sanhe` (San He, default), `quanshu` (Quan Shu, Complete Book), `zhongzhou_wang` (Zhong Zhou, Wang Ting Zhi), `qintian` (Lu Bin Zhao / Qin Tian Men), `beipai` (Bei Pai, Northern School), `feixing` (Fei Xing, Flying Star), `wenmo` (same as 文墨天机's default); `starRules` overrides single items on top of a preset. Every chart states the school it used (`school`, plus a `ruleCode`). `ziwei_reading` and `fatestar_save_chart` do not take a school yet. Changed 2026-12-04; before that every chart was San He.
+- Default (San He) Geng-stem Si Hua: Lu Tai Yang, Quan Wu Qu, Ke Tian Tong, Ji Tai Yin. This is a modern common reading not found in the classical texts; other schools and editions differ.
 - Transit Si Hua: annual uses the year stem; monthly / daily / hourly use the real calendar month / day / hour stem (same as iztro and 文墨天机; changed 2026-11-23, earlier results for these three levels differed); decade and minor periods use the palace stem.
 - Late Zi hour: a birth from 23:00 to 23:59 counts as the next day's Zi hour (the lunar day and day pillar move to the next day), same as 文墨天机 and most Ziwei software; changed 2026-12-02, earlier results for these births differed. With longitude, the true-solar-time hour decides.
 - Pricing: charts and transits are free; AI readings cost US$0.10 (long questions US$0.20). New accounts get a one-time US$3 trial.
@@ -17,8 +18,8 @@ and ask the AI reader "Zheng Daqian" (郑大钱) questions about a chart.
 
 | Tool | What it does | Cost |
 |---|---|---|
-| ziwei_chart | Natal chart: 12 palaces, 14 main stars, brightness, Si Hua, patterns | Free |
-| ziwei_transits | Decade / minor / annual / monthly / daily / hourly periods | Free |
+| ziwei_chart | Natal chart: 12 palaces, 14 main stars, brightness, Si Hua, patterns (optional `school` preset) | Free |
+| ziwei_transits | Decade / minor / annual / monthly / daily / hourly periods (optional `school` preset) | Free |
 | ziwei_reading | AI reading of a chart for a question | Paid |
 | fatestar_credits | Remaining coins | Free (sign-in) |
 | fatestar_list_charts / fatestar_get_chart / fatestar_save_chart | Charts saved in your account (the list pages: pass the returned `nextCursor` as `cursor`) | Free (sign-in) |
